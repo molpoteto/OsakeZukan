@@ -1,0 +1,41 @@
+{
+  "name": "おさけずかん",
+  "short_name": "おさけずかん",
+  "description": "出会ったお酒をポケモンずかん風にコレクションするアプリ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fff5f5",
+  "theme_color": "#e34b56",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon_192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon_512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["lifestyle", "food"],
+  "lang": "ja",
+  "shortcuts": [
+    {
+      "name": "ラベル撮影でずかん登録する",
+      "short_name": "ラベル撮影",
+      "description": "カメラを起動して新しいお酒を登録します",
+      "url": "./index.html?action=camera",
+      "icons": [
+        {
+          "src": "icon_192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
